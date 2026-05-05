@@ -4,4 +4,7 @@ draft = false
 title = 'My First Post'
 +++
 ## Introduction
-Himanshu rockstar
+### Himanshu Sharma
+I'm himanshu and my major is Information Science and I'm from jaipur Rajasthan.
+
+
