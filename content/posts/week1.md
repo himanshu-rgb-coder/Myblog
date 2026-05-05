@@ -1,6 +1,6 @@
 +++
 date = '2026-05-05T18:55:29+05:30'
-draft = true
+draft = false
 title = 'Week1'
 +++
 
